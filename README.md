@@ -55,6 +55,10 @@ to `python3 scripts/build_data.py` and the output directory to `public`. On GitH
 
 Journal policies and impact factors change. Always confirm on the journal's own page before you submit.
 
+## Cite
+
+If journalfree helped your work, use **Cite this repository** on the GitHub page, or see [CITATION.cff](CITATION.cff).
+
 ## Licence
 
 Code: [MIT](LICENSE). Data (`data/journals.csv`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

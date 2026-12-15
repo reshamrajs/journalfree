@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "journalfree"
+abstract: "Find Q1 journals you can publish in without paying an APC. Searchable, filterable, community-maintained."
+authors:
+  - family-names: Shivwanshi
+    given-names: "Resham Raj"
+    affiliation: "School of Computer Science, UPES, Dehradun, India"
+repository-code: "https://github.com/reshamrajs/journalfree"
+url: "https://reshamrajs.github.io/journalfree/"
+keywords:
+  - "academic-publishing"
+  - "journals"
+  - "open-access"
+  - "open-science"
+  - "research"
