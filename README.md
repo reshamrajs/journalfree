@@ -11,6 +11,8 @@ especially students and early-career researchers in India and other low- and mid
 Most leading journals still have a **free subscription route**, and most let you share your accepted
 manuscript openly (green open access). JournalFree lists them in one searchable place.
 
+[![JournalFree screenshot: searchable journal cards with filters](public/preview.png)](https://reshamrajs.github.io/journalfree/)
+
 ## Features
 
 - Search by journal, publisher, subject or note
